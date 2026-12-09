@@ -160,7 +160,7 @@ function polylang_slug_filter_queries( $query ) {
 	$matches = array_values( $matches );
 
 	// SELECT, FROM, INNER JOIN, WHERE, WHERE CLAUSE (additional), ORBER BY (if included)
-	$sql_query = $matches[1] . $matches[2] . $join_clause . $matches[3] . $where_clause . $matches[4];
+	$sql_query = $matches[1] . $matches[2] . ' ' . trim($join_clause) . ' ' . $matches[3] . $where_clause . $matches[4];
 
 	/**
 	 * Disable front end query modification.
