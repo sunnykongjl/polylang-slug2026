@@ -1,3 +1,5 @@
+#This is a fix in response to the Polylang updates in 2026. 
+
 # Polylang Slug
 - Contributors: grapplerulrich
 - Requires at least: 3.9
